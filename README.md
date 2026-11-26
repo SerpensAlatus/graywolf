@@ -1,3 +1,46 @@
+<!-- GRAYWOLF-DWD-EXTENSION -->
+
+# Graywolf DWD Weather Alerts
+
+![Status](https://img.shields.io/badge/status-beta-orange)
+![License](https://img.shields.io/badge/license-GPL--2.0-blue)
+![APRS](https://img.shields.io/badge/APRS-Weather%20Alerts-green)
+![Platform](https://img.shields.io/badge/tested-Linux%20ARM64-blue)
+
+**Automated German Weather Service alerts for APRS.**
+
+This fork extends Graywolf with:
+
+- Automatic DWD weather warnings
+- APRS RF warning objects
+- Intelligent spatial clustering
+- Automatic ALL CLEAR announcements
+- Persistent SQLite weather archive
+- Warning revision history
+- APRS transmission logging
+- Interactive statistics and CSV export
+- Configurable RF safety mechanisms
+
+## DWD Extension Documentation
+
+- [Overview and Features](docs/dwd/README.md)
+- [Installation and Configuration](docs/dwd/INSTALL.md)
+- [Changelog](docs/dwd/CHANGELOG.md)
+- [Release Notes](docs/dwd/RELEASE.md)
+
+**Maintainer:** DG2GSV, Germany
+
+**Based on:** Graywolf v0.14.12 by Chris Snell
+
+Weather data provided by Deutscher Wetterdienst (DWD).
+
+This experimental extension is not a certified
+emergency warning system.
+
+---
+
+# Original Graywolf Documentation
+
 <p align="center">
   <img src="assets/graywolf.svg" alt="Graywolf" width="300">
 </p>
