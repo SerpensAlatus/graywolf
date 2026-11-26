@@ -178,3 +178,15 @@ This derivative work retains the upstream
 Graywolf GPL-2.0 license.
 
 See the LICENSE file in the repository.
+
+## Development and security status
+
+This is an experimental development version.
+
+The isolated build and DWD unit tests passed.
+A comprehensive security audit is pending.
+
+Keep RF disabled during initial evaluation.
+Restrict web interface access to trusted users.
+
+See [Data Sources](DATA-SOURCES.md).

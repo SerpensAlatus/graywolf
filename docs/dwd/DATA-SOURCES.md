@@ -42,3 +42,19 @@ This software is an independent amateur radio
 project and is not endorsed by DWD.
 
 Always consult official DWD warnings.
+
+## Bundled region list
+
+File: web/public/dwd-regions.json
+
+Data source: Deutscher Wetterdienst (DWD).
+
+The bundled list was generated from DWD data
+by extracting regional identifiers and names
+and converting them into JSON format.
+
+Data basis: Deutscher Wetterdienst,
+modified by DG2GSV.
+
+See the applicable DWD Open Data terms:
+https://www.dwd.de/copyright
