@@ -13,6 +13,7 @@ export const LAYER_TOGGLES_DEFAULTS = {
   stations: true,
   trails: true,
   weather: true,
+  dwdWarnings: true,
   myPosition: true,
   fixedPoints: true,
   fronts: true,

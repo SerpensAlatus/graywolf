@@ -3,6 +3,7 @@ package dwd
 import (
 	"crypto/sha256"
 	"fmt"
+	"regexp"
 	"strings"
 	"time"
 
@@ -20,8 +21,8 @@ func ObjectName(regionID string, a Alert) string {
 func aprsText(s string) string {
 	replacer := strings.NewReplacer(
 		"Ä", "AE", "Ö", "OE", "Ü", "UE",
-		"ä", "ae", "ö", "oe", "ü", "ue",
-		"ß", "SS",
+		"ä", "AE", "ö", "OE", "ü", "UE",
+		"ß", "SS", "ẞ", "SS",
 	)
 
 	s = strings.ToUpper(replacer.Replace(s))
@@ -32,7 +33,6 @@ func aprsText(s string) string {
 			b.WriteRune(r)
 		}
 	}
-
 	return b.String()
 }
 
@@ -49,25 +49,64 @@ func ObjectPacket(
 
 	name := ObjectName(regionID, a)
 
-	// Select the weather symbol dynamically.
-	symbolTable, symbolCode := WeatherSymbol(a.Event)
+	// APRS warning triangle in the alternate symbol table.
+	symbolTable, symbolCode := byte('\\'), byte('!')
 
-	status := "ACTIVE"
-	if !live {
-		status = "ENDED"
+	// Use UTC for the on-air expiry timestamp.
+	expires := a.EndTime().UTC().Format("02.01 15:04Z")
+	event := strings.Join(strings.Fields(aprsText(a.Event)), " ")
+	description := strings.Join(strings.Fields(aprsText(a.Description)), " ")
+
+	if event == "" {
+		event = "WETTERWARNUNG"
+	}
+	if len(event) > 22 {
+		event = event[:22]
 	}
 
-	event := aprsText(a.Event)
-	if len(event) > 25 {
-		event = event[:25]
+	status := "DWD"
+	if !live {
+		status = "DWD ENDE"
 	}
 
 	comment := fmt.Sprintf(
-		"DWD L%d %s %s",
-		a.Level,
-		event,
-		status,
+		"%s L%d %s ENDE %s",
+		status, a.Level, event, expires,
 	)
+
+	if live {
+		// Prefer measurable weather details from the DWD text.
+		// Prefer complete temperature ranges.
+		rangeRE := regexp.MustCompile(
+			`-?\d+(?:[.,]\d+)?\s+(?:BIS|UND)\s+-?\d+(?:[.,]\d+)?\s*(?:GRAD|C)\b`,
+		)
+
+		// Otherwise find quantitative weather details.
+		valueRE := regexp.MustCompile(
+			`(?:BIS\s+)?-?\d+(?:[.,]\d+)?\s*(?:CM|MM|KM/H|M/S|GRAD|L/M2)\b`,
+		)
+
+		detail := rangeRE.FindString(description)
+		if detail == "" {
+			detail = valueRE.FindString(description)
+		}
+
+		// Include a short, complete description only if
+		// no quantitative detail was found.
+		if detail == "" {
+			sentence := strings.SplitN(description, ".", 2)[0]
+			if len(sentence) > 0 && len(sentence) <= 30 {
+				detail = sentence
+			}
+		}
+
+		remaining := 75 - len(comment) - 1
+		if remaining > 0 && len(detail) <= remaining {
+			if detail != "" {
+				comment += " " + detail
+			}
+		}
+	}
 
 	return beacon.ObjectInfo(
 		name,

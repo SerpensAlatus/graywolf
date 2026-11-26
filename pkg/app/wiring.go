@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/chrissnell/graywolf/pkg/dwdtx"
 	"net"
 	"net/http"
 	httppprof "net/http/pprof"
@@ -494,9 +495,18 @@ func (a *App) wireServicesInner(ctx context.Context) error {
 		}
 
 		plog.Record(e)
+		if source.Kind == "dwd" {
+			dwdtx.ConfirmTX(source.Detail)
+
+			a.logger.Info("DWD TX dispatched",
+				"object", source.Detail,
+				"channel", channel,
+				"frame", frame.String(),
+			)
+		}
 
 		// Feed our own beacon position into the station cache.
-		if source.Kind == "beacon" && pkt != nil {
+		if (source.Kind == "beacon" || source.Kind == "dwd") && pkt != nil {
 			if entries := stationcache.ExtractEntry(pkt, "beacon", "TX", channel); len(entries) > 0 {
 				sc.Update(entries)
 			}
@@ -1364,6 +1374,7 @@ func (a *App) wireHTTP(ctx context.Context) error {
 		return fmt.Errorf("webapi new: %w", err)
 	}
 	a.apiSrv = apiSrv
+	apiSrv.SetDWDTest(a.sendDWDTest)
 
 	// Status fn loads a.ig on each call so an iGate constructed at
 	// runtime (via the enable toggle) becomes visible to /api/status

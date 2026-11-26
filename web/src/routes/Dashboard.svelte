@@ -7,6 +7,7 @@
   import { beaconLabel } from '../lib/beaconLabel.js';
   import PageHeader from '../components/PageHeader.svelte';
   import PacketLogViewer from '../components/PacketLogViewer.svelte';
+  import DWDWarnings from '../components/DWDWarnings.svelte';
   import { logPrefsState } from '../lib/settings/log-prefs-store.svelte.js';
 
   let packets = $state([]);
@@ -238,6 +239,8 @@
     </div>
   </div>
 {/if}
+
+<DWDWarnings />
 
 <!-- Channel Cards -->
 <div class="channel-grid">

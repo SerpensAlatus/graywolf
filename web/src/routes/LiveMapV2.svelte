@@ -32,6 +32,7 @@
   import { createRadarFrames } from '../lib/map/radar-frames.svelte.js';
   import { mapsState } from '../lib/settings/maps-store.svelte.js';
   import { mountFixedPointsLayer } from '../lib/map/layers/fixed-points.js';
+  import { mountDWDWarningsLayer } from '../lib/map/layers/dwd-warnings.js';
   import { fixedPointsStore } from '../lib/map/fixed-points-store.svelte.js';
   import FixedPointDialog from '../lib/map/fixed-point-dialog.svelte';
   import { renderStationPopupHTML } from '../lib/map/popup.js';
@@ -108,6 +109,7 @@
   let heatmapLayer = null;
   let heatmapTimer = null;
   let fixedPointsLayer = null;
+  let dwdWarningsLayer = null;
 
   // Bumping this key fully remounts <MaplibreMap>, which is how we recover
   // from a permanent WebGL context loss (graywolf#461): the map component's
@@ -729,6 +731,7 @@
     // first run -- so without this call pre-existing points stay invisible
     // until the next store mutation. (graywolf#347)
     fixedPointsLayer.refresh();
+    dwdWarningsLayer = mountDWDWarningsLayer(map, { visible: layerToggles.dwdWarnings });
     // Then pull the server-side set so points placed on another device (or
     // before a browser-data wipe) show up here. load() reassigns the store
     // array, so the refresh $effect re-runs once this resolves. (graywolf#347)
@@ -761,6 +764,7 @@
     windBarbsLayer.setVisible(layerToggles.weather);
     myPositionLayer.setVisible(layerToggles.myPosition);
     fixedPointsLayer.setVisible(layerToggles.fixedPoints);
+    dwdWarningsLayer.setVisible(layerToggles.dwdWarnings);
     // Fronts layer disabled for now.
     // frontsLayer.setVisible(layerToggles.fronts);
     const initialPred = layerToggles.directRxOnly
@@ -1028,6 +1032,11 @@
     const v = layerToggles.fixedPoints;
     fixedPointsLayer?.setVisible(v);
   });
+  $effect(() => {
+    const visible = layerToggles.dwdWarnings;
+    dwdWarningsLayer?.setVisible(visible);
+  });
+
   // Surface fronts: toggle visibility, and run the slow manifest poll only while
   // the overlay is on (mirrors the radar manifest poll being gated on its
   // visibility). Reading `v` before the optional-chain registers the dep.
@@ -1263,6 +1272,7 @@
     hoverPathLayer?.destroy();
     myPositionLayer?.destroy();
     fixedPointsLayer?.destroy();
+    dwdWarningsLayer?.destroy();
     radarLayer = null;
     frontsLayer = null;
     heatmapLayer = null;
@@ -1421,6 +1431,14 @@
           <span>Fronts</span>
         </label>
         -->
+        <label class="toggle-row">
+          <input
+            type="checkbox"
+            checked={layerToggles.dwdWarnings}
+            onchange={(e) => (layerToggles.dwdWarnings = e.currentTarget.checked)}
+          />
+          <span>DWD Weather Alerts</span>
+        </label>
         <label class="toggle-row">
           <input
             type="checkbox"

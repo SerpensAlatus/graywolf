@@ -40,6 +40,8 @@
     { path: '/beacons', label: 'Beacons' },
     { path: '/channels', label: 'Channels' },
     { path: '/digipeater', label: 'Digipeater' },
+    { path: '/preferences/dwd', label: 'DWD Weather Alerts' },
+    { path: '/dwd-history', label: 'DWD History' },
     { path: '/preferences', label: 'General' },
     { path: '/gps', label: 'GPS' },
     { path: '/igate', label: 'iGate' },

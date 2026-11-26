@@ -55,3 +55,36 @@ android/local.properties
 
 # Local DWD warning state
 /dwd-state.json
+
+
+# Local DWD development artifacts
+/graywolf-dwd-*
+/Current
+/Downloading
+/Future
+/Installing
+/PATH
+/Resolved
+
+# Local backups
+*.backup
+*.backup-*
+*.before-*
+*.pre-final
+*.pre-weather
+*.dwd-backup
+*.bak
+
+# Local DWD runtime state
+/dwd-tx-state.json
+/dwd-tx-state.json.history.json
+
+# Local credentials and databases
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.pem
+*.key

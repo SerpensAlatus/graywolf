@@ -1,0 +1,1606 @@
+[
+  {
+    "id": "108425000",
+    "name": "Alb-Donau-Kreis"
+  },
+  {
+    "id": "115081000",
+    "name": "Altmarkkreis Salzwedel"
+  },
+  {
+    "id": "111000000",
+    "name": "Berlin"
+  },
+  {
+    "id": "108435000",
+    "name": "Bodenseekreis"
+  },
+  {
+    "id": "105314000",
+    "name": "Bonn"
+  },
+  {
+    "id": "115084000",
+    "name": "Burgenlandkreis"
+  },
+  {
+    "id": "107333000",
+    "name": "Donnersbergkreis"
+  },
+  {
+    "id": "107232000",
+    "name": "Eifelkreis Bitburg-Prüm"
+  },
+  {
+    "id": "105954000",
+    "name": "Ennepe-Ruhr-Kreis"
+  },
+  {
+    "id": "108236000",
+    "name": "Enzkreis"
+  },
+  {
+    "id": "114521000",
+    "name": "Erzgebirgskreis"
+  },
+  {
+    "id": "104011000",
+    "name": "Hansestadt Bremen"
+  },
+  {
+    "id": "102000000",
+    "name": "Hansestadt Hamburg"
+  },
+  {
+    "id": "101003000",
+    "name": "Hansestadt Lübeck"
+  },
+  {
+    "id": "113003000",
+    "name": "Hansestadt Rostock"
+  },
+  {
+    "id": "103358000",
+    "name": "Heidekreis"
+  },
+  {
+    "id": "105958000",
+    "name": "Hochsauerlandkreis"
+  },
+  {
+    "id": "106434000",
+    "name": "Hochtaunuskreis"
+  },
+  {
+    "id": "108126000",
+    "name": "Hohenlohekreis"
+  },
+  {
+    "id": "116070000",
+    "name": "Ilm-Kreis"
+  },
+  {
+    "id": "107131000",
+    "name": "Kreis Ahrweiler"
+  },
+  {
+    "id": "109771000",
+    "name": "Kreis Aichach-Friedberg"
+  },
+  {
+    "id": "116077000",
+    "name": "Kreis Altenburger Land"
+  },
+  {
+    "id": "107132000",
+    "name": "Kreis Altenkirchen (Westerwald)"
+  },
+  {
+    "id": "109171000",
+    "name": "Kreis Altötting"
+  },
+  {
+    "id": "107331000",
+    "name": "Kreis Alzey-Worms"
+  },
+  {
+    "id": "109371000",
+    "name": "Kreis Amberg-Sulzbach"
+  },
+  {
+    "id": "103451000",
+    "name": "Kreis Ammerland"
+  },
+  {
+    "id": "115082000",
+    "name": "Kreis Anhalt-Bitterfeld"
+  },
+  {
+    "id": "109571000",
+    "name": "Kreis Ansbach"
+  },
+  {
+    "id": "109671000",
+    "name": "Kreis Aschaffenburg"
+  },
+  {
+    "id": "109772000",
+    "name": "Kreis Augsburg"
+  },
+  {
+    "id": "103452000",
+    "name": "Kreis Aurich"
+  },
+  {
+    "id": "107332000",
+    "name": "Kreis Bad Dürkheim"
+  },
+  {
+    "id": "109672000",
+    "name": "Kreis Bad Kissingen"
+  },
+  {
+    "id": "107133000",
+    "name": "Kreis Bad Kreuznach"
+  },
+  {
+    "id": "109173000",
+    "name": "Kreis Bad Tölz-Wolfratshausen"
+  },
+  {
+    "id": "109471000",
+    "name": "Kreis Bamberg"
+  },
+  {
+    "id": "112060000",
+    "name": "Kreis Barnim"
+  },
+  {
+    "id": "114625000",
+    "name": "Kreis Bautzen"
+  },
+  {
+    "id": "109472000",
+    "name": "Kreis Bayreuth"
+  },
+  {
+    "id": "109172000",
+    "name": "Kreis Berchtesgadener Land"
+  },
+  {
+    "id": "106431000",
+    "name": "Kreis Bergstraße"
+  },
+  {
+    "id": "107231000",
+    "name": "Kreis Bernkastel-Wittlich"
+  },
+  {
+    "id": "108426000",
+    "name": "Kreis Biberach"
+  },
+  {
+    "id": "107134000",
+    "name": "Kreis Birkenfeld"
+  },
+  {
+    "id": "105554000",
+    "name": "Kreis Borken"
+  },
+  {
+    "id": "108315000",
+    "name": "Kreis Breisgau-Hochschwarzwald"
+  },
+  {
+    "id": "108115000",
+    "name": "Kreis Böblingen"
+  },
+  {
+    "id": "115083000",
+    "name": "Kreis Börde"
+  },
+  {
+    "id": "108235000",
+    "name": "Kreis Calw"
+  },
+  {
+    "id": "103351000",
+    "name": "Kreis Celle"
+  },
+  {
+    "id": "109372000",
+    "name": "Kreis Cham"
+  },
+  {
+    "id": "103453000",
+    "name": "Kreis Cloppenburg"
+  },
+  {
+    "id": "109473000",
+    "name": "Kreis Coburg"
+  },
+  {
+    "id": "107135000",
+    "name": "Kreis Cochem-Zell"
+  },
+  {
+    "id": "105558000",
+    "name": "Kreis Coesfeld"
+  },
+  {
+    "id": "103352000",
+    "name": "Kreis Cuxhaven"
+  },
+  {
+    "id": "109174000",
+    "name": "Kreis Dachau"
+  },
+  {
+    "id": "112061000",
+    "name": "Kreis Dahme-Spreewald"
+  },
+  {
+    "id": "106432000",
+    "name": "Kreis Darmstadt-Dieburg"
+  },
+  {
+    "id": "109271000",
+    "name": "Kreis Deggendorf"
+  },
+  {
+    "id": "103251000",
+    "name": "Kreis Diepholz"
+  },
+  {
+    "id": "109773000",
+    "name": "Kreis Dillingen a.d. Donau"
+  },
+  {
+    "id": "109279000",
+    "name": "Kreis Dingolfing-Landau"
+  },
+  {
+    "id": "101051000",
+    "name": "Kreis Dithmarschen"
+  },
+  {
+    "id": "109779000",
+    "name": "Kreis Donau-Ries"
+  },
+  {
+    "id": "105358000",
+    "name": "Kreis Düren"
+  },
+  {
+    "id": "109175000",
+    "name": "Kreis Ebersberg"
+  },
+  {
+    "id": "116061000",
+    "name": "Kreis Eichsfeld"
+  },
+  {
+    "id": "109176000",
+    "name": "Kreis Eichstätt"
+  },
+  {
+    "id": "112062000",
+    "name": "Kreis Elbe-Elster"
+  },
+  {
+    "id": "108316000",
+    "name": "Kreis Emmendingen"
+  },
+  {
+    "id": "103454000",
+    "name": "Kreis Emsland"
+  },
+  {
+    "id": "109177000",
+    "name": "Kreis Erding"
+  },
+  {
+    "id": "109572000",
+    "name": "Kreis Erlangen-Höchstadt"
+  },
+  {
+    "id": "108116000",
+    "name": "Kreis Esslingen"
+  },
+  {
+    "id": "105366000",
+    "name": "Kreis Euskirchen"
+  },
+  {
+    "id": "109474000",
+    "name": "Kreis Forchheim"
+  },
+  {
+    "id": "109178000",
+    "name": "Kreis Freising"
+  },
+  {
+    "id": "108237000",
+    "name": "Kreis Freudenstadt"
+  },
+  {
+    "id": "109272000",
+    "name": "Kreis Freyung-Grafenau"
+  },
+  {
+    "id": "103455000",
+    "name": "Kreis Friesland"
+  },
+  {
+    "id": "106631000",
+    "name": "Kreis Fulda"
+  },
+  {
+    "id": "109179000",
+    "name": "Kreis Fürstenfeldbruck"
+  },
+  {
+    "id": "109573000",
+    "name": "Kreis Fürth"
+  },
+  {
+    "id": "109180000",
+    "name": "Kreis Garmisch-Partenkirchen"
+  },
+  {
+    "id": "107334000",
+    "name": "Kreis Germersheim"
+  },
+  {
+    "id": "106531000",
+    "name": "Kreis Gießen"
+  },
+  {
+    "id": "103151000",
+    "name": "Kreis Gifhorn"
+  },
+  {
+    "id": "103153000",
+    "name": "Kreis Goslar"
+  },
+  {
+    "id": "116067000",
+    "name": "Kreis Gotha"
+  },
+  {
+    "id": "103456000",
+    "name": "Kreis Grafschaft Bentheim"
+  },
+  {
+    "id": "116076000",
+    "name": "Kreis Greiz"
+  },
+  {
+    "id": "106433000",
+    "name": "Kreis Groß-Gerau"
+  },
+  {
+    "id": "108117000",
+    "name": "Kreis Göppingen"
+  },
+  {
+    "id": "114626000",
+    "name": "Kreis Görlitz"
+  },
+  {
+    "id": "103159000",
+    "name": "Kreis Göttingen"
+  },
+  {
+    "id": "109774000",
+    "name": "Kreis Günzburg"
+  },
+  {
+    "id": "105754000",
+    "name": "Kreis Gütersloh"
+  },
+  {
+    "id": "103252000",
+    "name": "Kreis Hameln-Pyrmont"
+  },
+  {
+    "id": "103353000",
+    "name": "Kreis Harburg"
+  },
+  {
+    "id": "115085000",
+    "name": "Kreis Harz"
+  },
+  {
+    "id": "109674000",
+    "name": "Kreis Haßberge"
+  },
+  {
+    "id": "112063000",
+    "name": "Kreis Havelland"
+  },
+  {
+    "id": "108135000",
+    "name": "Kreis Heidenheim"
+  },
+  {
+    "id": "108125000",
+    "name": "Kreis Heilbronn"
+  },
+  {
+    "id": "105370000",
+    "name": "Kreis Heinsberg"
+  },
+  {
+    "id": "103154000",
+    "name": "Kreis Helmstedt"
+  },
+  {
+    "id": "105758000",
+    "name": "Kreis Herford"
+  },
+  {
+    "id": "106632000",
+    "name": "Kreis Hersfeld-Rotenburg"
+  },
+  {
+    "id": "101053000",
+    "name": "Kreis Herzogtum Lauenburg"
+  },
+  {
+    "id": "116069000",
+    "name": "Kreis Hildburghausen"
+  },
+  {
+    "id": "103254000",
+    "name": "Kreis Hildesheim"
+  },
+  {
+    "id": "109475000",
+    "name": "Kreis Hof"
+  },
+  {
+    "id": "103255000",
+    "name": "Kreis Holzminden"
+  },
+  {
+    "id": "105762000",
+    "name": "Kreis Höxter"
+  },
+  {
+    "id": "115086000",
+    "name": "Kreis Jerichower Land"
+  },
+  {
+    "id": "107335000",
+    "name": "Kreis Kaiserslautern"
+  },
+  {
+    "id": "108215000",
+    "name": "Kreis Karlsruhe"
+  },
+  {
+    "id": "106633000",
+    "name": "Kreis Kassel"
+  },
+  {
+    "id": "109273000",
+    "name": "Kreis Kelheim"
+  },
+  {
+    "id": "109675000",
+    "name": "Kreis Kitzingen"
+  },
+  {
+    "id": "105154000",
+    "name": "Kreis Kleve"
+  },
+  {
+    "id": "108335000",
+    "name": "Kreis Konstanz"
+  },
+  {
+    "id": "109476000",
+    "name": "Kreis Kronach"
+  },
+  {
+    "id": "109477000",
+    "name": "Kreis Kulmbach"
+  },
+  {
+    "id": "107336000",
+    "name": "Kreis Kusel"
+  },
+  {
+    "id": "109181000",
+    "name": "Kreis Landsberg am Lech"
+  },
+  {
+    "id": "109274000",
+    "name": "Kreis Landshut"
+  },
+  {
+    "id": "103457000",
+    "name": "Kreis Leer"
+  },
+  {
+    "id": "114729000",
+    "name": "Kreis Leipzig"
+  },
+  {
+    "id": "109478000",
+    "name": "Kreis Lichtenfels"
+  },
+  {
+    "id": "106533000",
+    "name": "Kreis Limburg-Weilburg"
+  },
+  {
+    "id": "109776000",
+    "name": "Kreis Lindau (Bodensee)"
+  },
+  {
+    "id": "105766000",
+    "name": "Kreis Lippe"
+  },
+  {
+    "id": "108118000",
+    "name": "Kreis Ludwigsburg"
+  },
+  {
+    "id": "113076000",
+    "name": "Kreis Ludwigslust-Parchim"
+  },
+  {
+    "id": "108336000",
+    "name": "Kreis Lörrach"
+  },
+  {
+    "id": "103354000",
+    "name": "Kreis Lüchow-Dannenberg"
+  },
+  {
+    "id": "103355000",
+    "name": "Kreis Lüneburg"
+  },
+  {
+    "id": "109677000",
+    "name": "Kreis Main-Spessart"
+  },
+  {
+    "id": "107339000",
+    "name": "Kreis Mainz-Bingen"
+  },
+  {
+    "id": "115087000",
+    "name": "Kreis Mansfeld-Südharz"
+  },
+  {
+    "id": "106534000",
+    "name": "Kreis Marburg-Biedenkopf"
+  },
+  {
+    "id": "107137000",
+    "name": "Kreis Mayen-Koblenz"
+  },
+  {
+    "id": "113071000",
+    "name": "Kreis Mecklenburgische Seenplatte"
+  },
+  {
+    "id": "114627000",
+    "name": "Kreis Meißen"
+  },
+  {
+    "id": "110042000",
+    "name": "Kreis Merzig-Wadern"
+  },
+  {
+    "id": "105158000",
+    "name": "Kreis Mettmann"
+  },
+  {
+    "id": "109182000",
+    "name": "Kreis Miesbach"
+  },
+  {
+    "id": "109676000",
+    "name": "Kreis Miltenberg"
+  },
+  {
+    "id": "105770000",
+    "name": "Kreis Minden-Lübbecke"
+  },
+  {
+    "id": "114522000",
+    "name": "Kreis Mittelsachsen"
+  },
+  {
+    "id": "112064000",
+    "name": "Kreis Märkisch-Oderland"
+  },
+  {
+    "id": "109183000",
+    "name": "Kreis Mühldorf a. Inn"
+  },
+  {
+    "id": "109184000",
+    "name": "Kreis München"
+  },
+  {
+    "id": "109775000",
+    "name": "Kreis Neu-Ulm"
+  },
+  {
+    "id": "109185000",
+    "name": "Kreis Neuburg-Schrobenhausen"
+  },
+  {
+    "id": "109373000",
+    "name": "Kreis Neumarkt i.d. OPf."
+  },
+  {
+    "id": "110043000",
+    "name": "Kreis Neunkirchen"
+  },
+  {
+    "id": "109575000",
+    "name": "Kreis Neustadt a.d. Aisch-Bad Windsheim"
+  },
+  {
+    "id": "109374000",
+    "name": "Kreis Neustadt a.d. Waldnaab"
+  },
+  {
+    "id": "107138000",
+    "name": "Kreis Neuwied"
+  },
+  {
+    "id": "103256000",
+    "name": "Kreis Nienburg (Weser)"
+  },
+  {
+    "id": "101054000",
+    "name": "Kreis Nordfriesland"
+  },
+  {
+    "id": "116062000",
+    "name": "Kreis Nordhausen"
+  },
+  {
+    "id": "114730000",
+    "name": "Kreis Nordsachsen"
+  },
+  {
+    "id": "113074000",
+    "name": "Kreis Nordwestmecklenburg"
+  },
+  {
+    "id": "103155000",
+    "name": "Kreis Northeim"
+  },
+  {
+    "id": "109574000",
+    "name": "Kreis Nürnberger Land"
+  },
+  {
+    "id": "109780000",
+    "name": "Kreis Oberallgäu"
+  },
+  {
+    "id": "112065000",
+    "name": "Kreis Oberhavel"
+  },
+  {
+    "id": "112066000",
+    "name": "Kreis Oberspreewald-Lausitz"
+  },
+  {
+    "id": "112067000",
+    "name": "Kreis Oder-Spree"
+  },
+  {
+    "id": "106438000",
+    "name": "Kreis Offenbach am Main"
+  },
+  {
+    "id": "103458000",
+    "name": "Kreis Oldenburg"
+  },
+  {
+    "id": "105966000",
+    "name": "Kreis Olpe"
+  },
+  {
+    "id": "103459000",
+    "name": "Kreis Osnabrück"
+  },
+  {
+    "id": "109777000",
+    "name": "Kreis Ostallgäu"
+  },
+  {
+    "id": "103356000",
+    "name": "Kreis Osterholz"
+  },
+  {
+    "id": "101055000",
+    "name": "Kreis Ostholstein"
+  },
+  {
+    "id": "112068000",
+    "name": "Kreis Ostprignitz-Ruppin"
+  },
+  {
+    "id": "105774000",
+    "name": "Kreis Paderborn"
+  },
+  {
+    "id": "109275000",
+    "name": "Kreis Passau"
+  },
+  {
+    "id": "103157000",
+    "name": "Kreis Peine"
+  },
+  {
+    "id": "109186000",
+    "name": "Kreis Pfaffenhofen a.d. Ilm"
+  },
+  {
+    "id": "101056000",
+    "name": "Kreis Pinneberg"
+  },
+  {
+    "id": "101057000",
+    "name": "Kreis Plön"
+  },
+  {
+    "id": "112069000",
+    "name": "Kreis Potsdam-Mittelmark"
+  },
+  {
+    "id": "112070000",
+    "name": "Kreis Prignitz"
+  },
+  {
+    "id": "108216000",
+    "name": "Kreis Rastatt"
+  },
+  {
+    "id": "108436000",
+    "name": "Kreis Ravensburg"
+  },
+  {
+    "id": "105562000",
+    "name": "Kreis Recklinghausen"
+  },
+  {
+    "id": "109276000",
+    "name": "Kreis Regen"
+  },
+  {
+    "id": "109375000",
+    "name": "Kreis Regensburg"
+  },
+  {
+    "id": "101058000",
+    "name": "Kreis Rendsburg-Eckernförde"
+  },
+  {
+    "id": "108415000",
+    "name": "Kreis Reutlingen"
+  },
+  {
+    "id": "109673000",
+    "name": "Kreis Rhön-Grabfeld"
+  },
+  {
+    "id": "109187000",
+    "name": "Kreis Rosenheim"
+  },
+  {
+    "id": "113072000",
+    "name": "Kreis Rostock"
+  },
+  {
+    "id": "103357000",
+    "name": "Kreis Rotenburg (Wümme)"
+  },
+  {
+    "id": "109576000",
+    "name": "Kreis Roth"
+  },
+  {
+    "id": "109277000",
+    "name": "Kreis Rottal-Inn"
+  },
+  {
+    "id": "108325000",
+    "name": "Kreis Rottweil"
+  },
+  {
+    "id": "116073000",
+    "name": "Kreis Saalfeld-Rudolstadt"
+  },
+  {
+    "id": "110044000",
+    "name": "Kreis Saarlouis"
+  },
+  {
+    "id": "103257000",
+    "name": "Kreis Schaumburg"
+  },
+  {
+    "id": "101059000",
+    "name": "Kreis Schleswig-Flensburg"
+  },
+  {
+    "id": "116066000",
+    "name": "Kreis Schmalkalden-Meiningen"
+  },
+  {
+    "id": "109376000",
+    "name": "Kreis Schwandorf"
+  },
+  {
+    "id": "109678000",
+    "name": "Kreis Schweinfurt"
+  },
+  {
+    "id": "108127000",
+    "name": "Kreis Schwäbisch Hall"
+  },
+  {
+    "id": "101060000",
+    "name": "Kreis Segeberg"
+  },
+  {
+    "id": "105970000",
+    "name": "Kreis Siegen-Wittgenstein"
+  },
+  {
+    "id": "108437000",
+    "name": "Kreis Sigmaringen"
+  },
+  {
+    "id": "105974000",
+    "name": "Kreis Soest"
+  },
+  {
+    "id": "116072000",
+    "name": "Kreis Sonneberg"
+  },
+  {
+    "id": "112071000",
+    "name": "Kreis Spree-Neiße"
+  },
+  {
+    "id": "110046000",
+    "name": "Kreis St. Wendel"
+  },
+  {
+    "id": "103359000",
+    "name": "Kreis Stade"
+  },
+  {
+    "id": "109188000",
+    "name": "Kreis Starnberg"
+  },
+  {
+    "id": "101061000",
+    "name": "Kreis Steinburg"
+  },
+  {
+    "id": "105566000",
+    "name": "Kreis Steinfurt"
+  },
+  {
+    "id": "115090000",
+    "name": "Kreis Stendal"
+  },
+  {
+    "id": "101062000",
+    "name": "Kreis Stormarn"
+  },
+  {
+    "id": "109278000",
+    "name": "Kreis Straubing-Bogen"
+  },
+  {
+    "id": "114628000",
+    "name": "Kreis Sächsische Schweiz-Osterzgebirge"
+  },
+  {
+    "id": "116068000",
+    "name": "Kreis Sömmerda"
+  },
+  {
+    "id": "107337000",
+    "name": "Kreis Südliche Weinstraße"
+  },
+  {
+    "id": "107340000",
+    "name": "Kreis Südwestpfalz"
+  },
+  {
+    "id": "112072000",
+    "name": "Kreis Teltow-Fläming"
+  },
+  {
+    "id": "109377000",
+    "name": "Kreis Tirschenreuth"
+  },
+  {
+    "id": "109189000",
+    "name": "Kreis Traunstein"
+  },
+  {
+    "id": "107235000",
+    "name": "Kreis Trier-Saarburg"
+  },
+  {
+    "id": "108327000",
+    "name": "Kreis Tuttlingen"
+  },
+  {
+    "id": "108416000",
+    "name": "Kreis Tübingen"
+  },
+  {
+    "id": "112073000",
+    "name": "Kreis Uckermark"
+  },
+  {
+    "id": "103360000",
+    "name": "Kreis Uelzen"
+  },
+  {
+    "id": "105978000",
+    "name": "Kreis Unna"
+  },
+  {
+    "id": "109778000",
+    "name": "Kreis Unterallgäu"
+  },
+  {
+    "id": "103460000",
+    "name": "Kreis Vechta"
+  },
+  {
+    "id": "103361000",
+    "name": "Kreis Verden"
+  },
+  {
+    "id": "105166000",
+    "name": "Kreis Viersen"
+  },
+  {
+    "id": "113075000",
+    "name": "Kreis Vorpommern-Greifswald"
+  },
+  {
+    "id": "113073000",
+    "name": "Kreis Vorpommern-Rügen"
+  },
+  {
+    "id": "107233000",
+    "name": "Kreis Vulkaneifel"
+  },
+  {
+    "id": "106635000",
+    "name": "Kreis Waldeck-Frankenberg"
+  },
+  {
+    "id": "108337000",
+    "name": "Kreis Waldshut"
+  },
+  {
+    "id": "105570000",
+    "name": "Kreis Warendorf"
+  },
+  {
+    "id": "109190000",
+    "name": "Kreis Weilheim-Schongau"
+  },
+  {
+    "id": "116071000",
+    "name": "Kreis Weimarer Land"
+  },
+  {
+    "id": "109577000",
+    "name": "Kreis Weißenburg-Gunzenhausen"
+  },
+  {
+    "id": "105170000",
+    "name": "Kreis Wesel"
+  },
+  {
+    "id": "103461000",
+    "name": "Kreis Wesermarsch"
+  },
+  {
+    "id": "115091000",
+    "name": "Kreis Wittenberg"
+  },
+  {
+    "id": "103462000",
+    "name": "Kreis Wittmund"
+  },
+  {
+    "id": "103158000",
+    "name": "Kreis Wolfenbüttel"
+  },
+  {
+    "id": "109479000",
+    "name": "Kreis Wunsiedel i. Fichtelgebirge"
+  },
+  {
+    "id": "109679000",
+    "name": "Kreis Würzburg"
+  },
+  {
+    "id": "114524000",
+    "name": "Kreis Zwickau"
+  },
+  {
+    "id": "116065000",
+    "name": "Kyffhäuserkreis"
+  },
+  {
+    "id": "106532000",
+    "name": "Lahn-Dill-Kreis"
+  },
+  {
+    "id": "106435000",
+    "name": "Main-Kinzig-Kreis"
+  },
+  {
+    "id": "108128000",
+    "name": "Main-Tauber-Kreis"
+  },
+  {
+    "id": "106436000",
+    "name": "Main-Taunus-Kreis"
+  },
+  {
+    "id": "105962000",
+    "name": "Märkischer Kreis"
+  },
+  {
+    "id": "108225000",
+    "name": "Neckar-Odenwald-Kreis"
+  },
+  {
+    "id": "105374000",
+    "name": "Oberbergischer Kreis"
+  },
+  {
+    "id": "106437000",
+    "name": "Odenwaldkreis"
+  },
+  {
+    "id": "108317000",
+    "name": "Ortenaukreis"
+  },
+  {
+    "id": "108136000",
+    "name": "Ostalbkreis"
+  },
+  {
+    "id": "103241000",
+    "name": "Region Hannover"
+  },
+  {
+    "id": "110041000",
+    "name": "Regionalverband Saarbrücken"
+  },
+  {
+    "id": "108119000",
+    "name": "Rems-Murr-Kreis"
+  },
+  {
+    "id": "105362000",
+    "name": "Rhein-Erft-Kreis"
+  },
+  {
+    "id": "107140000",
+    "name": "Rhein-Hunsrück-Kreis"
+  },
+  {
+    "id": "105162000",
+    "name": "Rhein-Kreis Neuss"
+  },
+  {
+    "id": "107141000",
+    "name": "Rhein-Lahn-Kreis"
+  },
+  {
+    "id": "108226000",
+    "name": "Rhein-Neckar-Kreis"
+  },
+  {
+    "id": "107338000",
+    "name": "Rhein-Pfalz-Kreis"
+  },
+  {
+    "id": "105382000",
+    "name": "Rhein-Sieg-Kreis"
+  },
+  {
+    "id": "106439000",
+    "name": "Rheingau-Taunus-Kreis"
+  },
+  {
+    "id": "105378000",
+    "name": "Rheinisch-Bergischer Kreis"
+  },
+  {
+    "id": "116074000",
+    "name": "Saale-Holzland-Kreis"
+  },
+  {
+    "id": "116075000",
+    "name": "Saale-Orla-Kreis"
+  },
+  {
+    "id": "115088000",
+    "name": "Saalekreis"
+  },
+  {
+    "id": "110045000",
+    "name": "Saarpfalz-Kreis"
+  },
+  {
+    "id": "115089000",
+    "name": "Salzlandkreis"
+  },
+  {
+    "id": "106634000",
+    "name": "Schwalm-Eder-Kreis"
+  },
+  {
+    "id": "108326000",
+    "name": "Schwarzwald-Baar-Kreis"
+  },
+  {
+    "id": "109361000",
+    "name": "Stadt Amberg"
+  },
+  {
+    "id": "109561000",
+    "name": "Stadt Ansbach"
+  },
+  {
+    "id": "109661000",
+    "name": "Stadt Aschaffenburg"
+  },
+  {
+    "id": "109761000",
+    "name": "Stadt Augsburg"
+  },
+  {
+    "id": "108211000",
+    "name": "Stadt Baden-Baden"
+  },
+  {
+    "id": "109461000",
+    "name": "Stadt Bamberg"
+  },
+  {
+    "id": "109462000",
+    "name": "Stadt Bayreuth"
+  },
+  {
+    "id": "105711000",
+    "name": "Stadt Bielefeld"
+  },
+  {
+    "id": "105911000",
+    "name": "Stadt Bochum"
+  },
+  {
+    "id": "105512000",
+    "name": "Stadt Bottrop"
+  },
+  {
+    "id": "112051000",
+    "name": "Stadt Brandenburg"
+  },
+  {
+    "id": "103101000",
+    "name": "Stadt Braunschweig"
+  },
+  {
+    "id": "104012000",
+    "name": "Stadt Bremerhaven"
+  },
+  {
+    "id": "114511000",
+    "name": "Stadt Chemnitz"
+  },
+  {
+    "id": "109463000",
+    "name": "Stadt Coburg"
+  },
+  {
+    "id": "112052000",
+    "name": "Stadt Cottbus"
+  },
+  {
+    "id": "106411000",
+    "name": "Stadt Darmstadt"
+  },
+  {
+    "id": "103401000",
+    "name": "Stadt Delmenhorst"
+  },
+  {
+    "id": "115001000",
+    "name": "Stadt Dessau-Roßlau"
+  },
+  {
+    "id": "105913000",
+    "name": "Stadt Dortmund"
+  },
+  {
+    "id": "114612000",
+    "name": "Stadt Dresden"
+  },
+  {
+    "id": "105112000",
+    "name": "Stadt Duisburg"
+  },
+  {
+    "id": "105111000",
+    "name": "Stadt Düsseldorf"
+  },
+  {
+    "id": "116056000",
+    "name": "Stadt Eisenach"
+  },
+  {
+    "id": "103402000",
+    "name": "Stadt Emden"
+  },
+  {
+    "id": "116051000",
+    "name": "Stadt Erfurt"
+  },
+  {
+    "id": "109562000",
+    "name": "Stadt Erlangen"
+  },
+  {
+    "id": "105113000",
+    "name": "Stadt Essen"
+  },
+  {
+    "id": "101001000",
+    "name": "Stadt Flensburg"
+  },
+  {
+    "id": "107311000",
+    "name": "Stadt Frankenthal (Pfalz)"
+  },
+  {
+    "id": "112053000",
+    "name": "Stadt Frankfurt (Oder)"
+  },
+  {
+    "id": "106412000",
+    "name": "Stadt Frankfurt am Main"
+  },
+  {
+    "id": "108311000",
+    "name": "Stadt Freiburg im Breisgau"
+  },
+  {
+    "id": "109563000",
+    "name": "Stadt Fürth"
+  },
+  {
+    "id": "105513000",
+    "name": "Stadt Gelsenkirchen"
+  },
+  {
+    "id": "116052000",
+    "name": "Stadt Gera"
+  },
+  {
+    "id": "105914000",
+    "name": "Stadt Hagen"
+  },
+  {
+    "id": "115002000",
+    "name": "Stadt Halle (Saale)"
+  },
+  {
+    "id": "105915000",
+    "name": "Stadt Hamm"
+  },
+  {
+    "id": "108221000",
+    "name": "Stadt Heidelberg"
+  },
+  {
+    "id": "108121000",
+    "name": "Stadt Heilbronn"
+  },
+  {
+    "id": "105916000",
+    "name": "Stadt Herne"
+  },
+  {
+    "id": "109464000",
+    "name": "Stadt Hof"
+  },
+  {
+    "id": "109161000",
+    "name": "Stadt Ingolstadt"
+  },
+  {
+    "id": "116053000",
+    "name": "Stadt Jena"
+  },
+  {
+    "id": "107312000",
+    "name": "Stadt Kaiserslautern"
+  },
+  {
+    "id": "108212000",
+    "name": "Stadt Karlsruhe"
+  },
+  {
+    "id": "106611000",
+    "name": "Stadt Kassel"
+  },
+  {
+    "id": "109762000",
+    "name": "Stadt Kaufbeuren"
+  },
+  {
+    "id": "109763000",
+    "name": "Stadt Kempten (Allgäu)"
+  },
+  {
+    "id": "101002000",
+    "name": "Stadt Kiel"
+  },
+  {
+    "id": "107111000",
+    "name": "Stadt Koblenz"
+  },
+  {
+    "id": "105114000",
+    "name": "Stadt Krefeld"
+  },
+  {
+    "id": "105315000",
+    "name": "Stadt Köln"
+  },
+  {
+    "id": "107313000",
+    "name": "Stadt Landau in der Pfalz"
+  },
+  {
+    "id": "109261000",
+    "name": "Stadt Landshut"
+  },
+  {
+    "id": "114713000",
+    "name": "Stadt Leipzig"
+  },
+  {
+    "id": "105316000",
+    "name": "Stadt Leverkusen"
+  },
+  {
+    "id": "107314000",
+    "name": "Stadt Ludwigshafen am Rhein"
+  },
+  {
+    "id": "115003000",
+    "name": "Stadt Magdeburg"
+  },
+  {
+    "id": "107315000",
+    "name": "Stadt Mainz"
+  },
+  {
+    "id": "108222000",
+    "name": "Stadt Mannheim"
+  },
+  {
+    "id": "109764000",
+    "name": "Stadt Memmingen"
+  },
+  {
+    "id": "105116000",
+    "name": "Stadt Mönchengladbach"
+  },
+  {
+    "id": "105117000",
+    "name": "Stadt Mülheim an der Ruhr"
+  },
+  {
+    "id": "109162000",
+    "name": "Stadt München"
+  },
+  {
+    "id": "105515000",
+    "name": "Stadt Münster"
+  },
+  {
+    "id": "101004000",
+    "name": "Stadt Neumünster"
+  },
+  {
+    "id": "107316000",
+    "name": "Stadt Neustadt an der Weinstraße"
+  },
+  {
+    "id": "109564000",
+    "name": "Stadt Nürnberg"
+  },
+  {
+    "id": "105119000",
+    "name": "Stadt Oberhausen"
+  },
+  {
+    "id": "106413000",
+    "name": "Stadt Offenbach"
+  },
+  {
+    "id": "103403000",
+    "name": "Stadt Oldenburg (Oldb)"
+  },
+  {
+    "id": "103404000",
+    "name": "Stadt Osnabrück"
+  },
+  {
+    "id": "109262000",
+    "name": "Stadt Passau"
+  },
+  {
+    "id": "108231000",
+    "name": "Stadt Pforzheim"
+  },
+  {
+    "id": "107317000",
+    "name": "Stadt Pirmasens"
+  },
+  {
+    "id": "112054000",
+    "name": "Stadt Potsdam"
+  },
+  {
+    "id": "109362000",
+    "name": "Stadt Regensburg"
+  },
+  {
+    "id": "105120000",
+    "name": "Stadt Remscheid"
+  },
+  {
+    "id": "109163000",
+    "name": "Stadt Rosenheim"
+  },
+  {
+    "id": "103102000",
+    "name": "Stadt Salzgitter"
+  },
+  {
+    "id": "109565000",
+    "name": "Stadt Schwabach"
+  },
+  {
+    "id": "109662000",
+    "name": "Stadt Schweinfurt"
+  },
+  {
+    "id": "113004000",
+    "name": "Stadt Schwerin"
+  },
+  {
+    "id": "105122000",
+    "name": "Stadt Solingen"
+  },
+  {
+    "id": "107318000",
+    "name": "Stadt Speyer"
+  },
+  {
+    "id": "109263000",
+    "name": "Stadt Straubing"
+  },
+  {
+    "id": "108111000",
+    "name": "Stadt Stuttgart"
+  },
+  {
+    "id": "116054000",
+    "name": "Stadt Suhl"
+  },
+  {
+    "id": "107211000",
+    "name": "Stadt Trier"
+  },
+  {
+    "id": "108421000",
+    "name": "Stadt Ulm"
+  },
+  {
+    "id": "109363000",
+    "name": "Stadt Weiden i.d. OPf."
+  },
+  {
+    "id": "116055000",
+    "name": "Stadt Weimar"
+  },
+  {
+    "id": "106414000",
+    "name": "Stadt Wiesbaden"
+  },
+  {
+    "id": "103405000",
+    "name": "Stadt Wilhelmshaven"
+  },
+  {
+    "id": "103103000",
+    "name": "Stadt Wolfsburg"
+  },
+  {
+    "id": "107319000",
+    "name": "Stadt Worms"
+  },
+  {
+    "id": "105124000",
+    "name": "Stadt Wuppertal"
+  },
+  {
+    "id": "109663000",
+    "name": "Stadt Würzburg"
+  },
+  {
+    "id": "107320000",
+    "name": "Stadt Zweibrücken"
+  },
+  {
+    "id": "105334000",
+    "name": "StädteRegion Aachen"
+  },
+  {
+    "id": "116064000",
+    "name": "Unstrut-Hainich-Kreis"
+  },
+  {
+    "id": "106535000",
+    "name": "Vogelsbergkreis"
+  },
+  {
+    "id": "114523000",
+    "name": "Vogtlandkreis"
+  },
+  {
+    "id": "116063000",
+    "name": "Wartburgkreis"
+  },
+  {
+    "id": "106636000",
+    "name": "Werra-Meißner-Kreis"
+  },
+  {
+    "id": "107143000",
+    "name": "Westerwaldkreis"
+  },
+  {
+    "id": "106440000",
+    "name": "Wetteraukreis"
+  },
+  {
+    "id": "108417000",
+    "name": "Zollernalbkreis"
+  }
+]

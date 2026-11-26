@@ -53,6 +53,7 @@ import (
 // Server routes /api/* requests. It does not own the underlying
 // listener; cmd/graywolf composes it into its main mux.
 type Server struct {
+	dwdTestFn          func(context.Context, bool) error
 	store              *configstore.Store
 	bridge             *modembridge.Bridge
 	kissManager        *kiss.Manager
@@ -309,6 +310,10 @@ func (s *Server) RegisterRoutes(mux *http.ServeMux) {
 	s.registerTacticals(mux)
 	s.registerUpdates(mux)
 	s.registerUnits(mux)
+	s.registerDWD(mux)
+	s.registerDWDConfig(mux)
+	s.registerDWDGeo(mux)
+	s.registerDWDMap(mux)
 	s.registerTheme(mux)
 	s.registerMaps(mux)
 	s.registerCatalog(mux)
